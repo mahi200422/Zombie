@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Zombie Street Shootout</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Zombie Street Shootout</h1>
+
+  <div id="setup">
+    <label>Player Name: <input type="text" id="playerName"></label>
+    <label>Choose Weapon:
+      <select id="weaponSelect">
+        <option value="M4">M4</option>
+        <option value="BP50">BP50</option>
+        <option value="Shotgun">Shotgun</option>
+        <option value="Knife">Knife</option>
+      </select>
+    </label>
+    <button id="startBtn">Start Game</button>
+  </div>
+
+  <div id="game" style="display:none;">
+    <p id="status"></p>
+    <button id="attackBtn">Attack!</button>
+    <div id="log"></div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
